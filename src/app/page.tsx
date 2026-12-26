@@ -1,3 +1,5 @@
+import { ThemeSwitcher } from "@/component/layout/ThemeSwitcher";
+
 const colors = [
   { name: "background", className: "bg-background" },
   { name: "surface", className: "bg-surface" },
@@ -15,6 +17,7 @@ export default function Home() {
       <p className="font-mono text-meta text-accent">Design system preview</p>
       <h1 className="text-hero font-semibold">Think deeply.</h1>
       <h2 className="mt-8 text-section font-semibold">Section heading</h2>
+      <ThemeSwitcher></ThemeSwitcher>
       <h3 className="mt-4 text-card font-medium">Card heading</h3>
       <p className="mt-4 max-w-prose">
         Body text set in DM Sans. Understanding is just as important as

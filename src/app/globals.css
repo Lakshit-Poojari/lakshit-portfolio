@@ -18,8 +18,9 @@
   --space-grid: 0.75rem;
 }
 
+/* System mode: dark OS, unless light was chosen */
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme="light"]) {
     color-scheme: dark;
 
     --background: #17191b;
@@ -30,6 +31,19 @@
     --accent: #a6b5aa;
     --accent-decorative: #a6b5aa;
   }
+}
+
+/* Dark chosen manually */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --background: #17191b;
+  --surface: #292d30;
+  --foreground: #f3f2ee;
+  --muted: #a5a9a8;
+  --border: #414648;
+  --accent: #a6b5aa;
+  --accent-decorative: #a6b5aa;
 }
 
 @media (min-width: 48rem) {
