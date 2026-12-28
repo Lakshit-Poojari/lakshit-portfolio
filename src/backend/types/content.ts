@@ -1,3 +1,5 @@
+import { TechnologyId } from "@/content/technologies";
+
 export type Profile = {
   readonly name: string;
   readonly wordmark: string;
@@ -26,4 +28,15 @@ export type ApproachStep = {
   readonly id: string;
   readonly title: string;
   readonly description?: string;
+};
+
+export type Technology = {
+  readonly id: string;
+  readonly name: string;
+};
+
+export type SkillCategory = {
+  readonly id: string;
+  readonly title: string;
+  readonly technologyIds: readonly TechnologyId[];
 };
