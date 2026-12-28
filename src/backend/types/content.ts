@@ -50,3 +50,40 @@ export type Exploration = {
   readonly visible: boolean;
   readonly description?: string;
 };
+
+export type YearMonth = `${number}-${number}`;
+export type IsoDate = `${number}-${number}-${number}`;
+
+export type EmploymentType = "full-time" | "part-time" | "internship" | "contract";
+export type WorkArrangement = "on-site" | "hybrid" | "remote";
+
+export type Experience = {
+  readonly id: string;
+  readonly company: string;
+  readonly title: string;
+  readonly employmentType?: EmploymentType;
+  readonly workArrangement?: WorkArrangement;
+  readonly location?: string;
+  readonly startDate: YearMonth;
+  readonly endDate?: YearMonth;
+  readonly responsibilities: readonly string[];
+  readonly technologyIds: readonly TechnologyId[];
+  readonly visible: boolean;
+};
+
+export type Education = {
+  readonly id: string;
+  readonly degree: string;
+  readonly field: string;
+  readonly institution: string;
+  readonly university: string;
+  readonly startYear?: number;
+  readonly endYear: number;
+};
+
+export type Certification = {
+  readonly id: string;
+  readonly name: string;
+  readonly issuer: string;
+  readonly issuedOn?: IsoDate;
+};
