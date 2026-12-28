@@ -1,4 +1,4 @@
-import { ApproachStep } from "@/backend/types/content";
+import { ApproachStep } from "@/types/content";
 
 export const approachSteps: readonly ApproachStep[] = [
   { id: "understand", title: "Understand" },

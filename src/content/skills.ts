@@ -1,5 +1,4 @@
-import { SkillCategory } from "@/backend/types/content";
-
+import { SkillCategory } from "@/types/content";
 
 export const skillCategories: readonly SkillCategory[] = [
   {

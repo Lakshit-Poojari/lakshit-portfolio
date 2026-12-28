@@ -1,5 +1,4 @@
-import { Profile } from "@/backend/types/content";
-
+import { Profile } from "@/types/content";
 
 export const profile: Profile = {
   name: "Lakshit Poojari",

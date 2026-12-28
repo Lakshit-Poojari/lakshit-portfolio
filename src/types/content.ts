@@ -68,6 +68,7 @@ export type Experience = {
   readonly endDate?: YearMonth;
   readonly responsibilities: readonly string[];
   readonly technologyIds: readonly TechnologyId[];
+  readonly projectIds?: readonly string[];
   readonly visible: boolean;
 };
 
@@ -87,3 +88,25 @@ export type Certification = {
   readonly issuer: string;
   readonly issuedOn?: IsoDate;
 };
+
+export type ProjectCategory = "professional" | "personal";
+
+export type Project = {
+  readonly id: string;
+  readonly slug: string;
+  readonly title: string;
+  readonly category: ProjectCategory;
+  readonly summary: string;
+  readonly role: string;
+  readonly organization?: string;
+  readonly technologyIds: readonly TechnologyId[];
+  readonly liveUrl?: string;
+  readonly githubUrl?: string;
+  readonly coverImage?: {
+    readonly src: string;
+    readonly alt: string;
+  };
+  readonly published: boolean;
+  readonly featured: boolean;
+};
+

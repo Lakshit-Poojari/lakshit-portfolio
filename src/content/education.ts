@@ -1,5 +1,4 @@
-import { Education } from "@/backend/types/content";
-
+import { Education } from "@/types/content";
 
 export const educationEntries: readonly Education[] = [
   {

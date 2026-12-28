@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { DM_Sans, IBM_Plex_Mono, Manrope } from "next/font/google";
 import "./globals.css";
-import { themeScript } from "@/backend/lib/theme";
+import { themeScript } from "@/lib/theme";
 
 const dmSans = DM_Sans({
   variable: "--font-dm-sans",

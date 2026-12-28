@@ -1,5 +1,4 @@
-import { SocialLink } from "@/backend/types/content";
-
+import { SocialLink } from "@/types/content";
 
 export const socialLinks: readonly SocialLink[] = [
   {

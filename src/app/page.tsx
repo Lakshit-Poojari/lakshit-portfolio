@@ -1,4 +1,4 @@
-import { ThemeSwitcher } from "@/component/layout/ThemeSwitcher";
+import { ThemeSwitcher } from "@/components/layout/ThemeSwitcher";
 
 const colors = [
   { name: "background", className: "bg-background" },

@@ -1,8 +1,13 @@
 "use client";
 
-import { getServerTheme, getTheme, setTheme, subscribeToTheme, Theme } from "@/backend/lib/theme";
+import {
+  getServerTheme,
+  getTheme,
+  setTheme,
+  subscribeToTheme,
+  Theme,
+} from "@/lib/theme";
 import { useSyncExternalStore } from "react";
-
 
 const options: { value: Theme; label: string }[] = [
   { value: "light", label: "Light" },

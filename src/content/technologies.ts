@@ -1,4 +1,4 @@
-import { Technology } from "@/backend/types/content";
+import { Technology } from "@/types/content";
 
 export const technologies = [
   { id: "html", name: "HTML" },
@@ -26,6 +26,10 @@ export const technologies = [
   { id: "rest-api", name: "REST APIs" },
   { id: "jwt", name: "JWT authentication" },
   { id: "rbac", name: "Role-based access control" },
+  { id: "supabase-storage", name: "Supabase Storage" },
+  { id: "mysql2", name: "mysql2" },
+  { id: "vite", name: "Vite" },
+  { id: "axios", name: "Axios" },
 ] as const satisfies readonly Technology[];
 
 export type TechnologyId = (typeof technologies)[number]["id"];

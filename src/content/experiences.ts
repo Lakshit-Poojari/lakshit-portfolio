@@ -1,5 +1,4 @@
-import { Experience } from "@/backend/types/content";
-
+import { Experience } from "@/types/content";
 
 export const experiences: readonly Experience[] = [
   {
@@ -31,6 +30,7 @@ export const experiences: readonly Experience[] = [
       "Provided project support.",
     ],
     technologyIds: ["nodejs", "nextjs"],
+    projectIds: ["green-hill-events"],
     visible: true,
   },
   {

@@ -1,5 +1,4 @@
-import { Certification } from "@/backend/types/content";
-
+import { Certification } from "@/types/content";
 
 export const certifications: readonly Certification[] = [
   {
