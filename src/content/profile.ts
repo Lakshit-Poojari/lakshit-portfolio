@@ -14,7 +14,7 @@ export const profile: Profile = {
   philosophy: "Think deeply. Build thoughtfully. Keep exploring.",
   currentFocus: {
     primary: "Full Stack Development",
-    technologies: ["Next.js", "React", "Node.js"],
+    technologies: ["nextjs", "react", "nodejs"],
     exploring: ["Data Structures and Algorithms", "System Design"],
   },
 };

@@ -40,3 +40,13 @@ export type SkillCategory = {
   readonly title: string;
   readonly technologyIds: readonly TechnologyId[];
 };
+
+export type LearningStatus = "learning" | "planned" | "explored";
+
+export type Exploration = {
+  readonly id: string;
+  readonly title: string;
+  readonly status: LearningStatus;
+  readonly visible: boolean;
+  readonly description?: string;
+};
