@@ -14,6 +14,10 @@ export type Profile = {
     readonly technologies: readonly TechnologyId[];
     readonly exploring: readonly string[];
   };
+  readonly editorialIntro: {
+    readonly title: string;
+    readonly body: string;
+  };
 };
 
 export type SocialPlatform = "github" | "linkedin" | "email";
