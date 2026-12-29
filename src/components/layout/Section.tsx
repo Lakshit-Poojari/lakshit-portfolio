@@ -5,7 +5,7 @@ type SectionProps = ComponentPropsWithoutRef<"section">;
 
 export default function Section({ children, className = "", ...props }: SectionProps) {
   return (
-    <section className={`py-16 md:py-22 lg:py-30] ${className}`} {...props}>
+    <section className={`py-section ${className}`} {...props}>
       <Container>{children}</Container>
     </section>
   );

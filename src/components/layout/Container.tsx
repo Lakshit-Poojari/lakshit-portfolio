@@ -7,7 +7,7 @@ type ContainerProps = {
 
 export default function Container({ children, className = "" }: ContainerProps) {
   return (
-    <div className={`mx-auto w-full max-w-content px-5 md:px-9 lg:px-16 ${className}`}>
+    <div className={`mx-auto w-full max-w-content px-gutter ${className}`}>
       {children}
     </div>
   );
