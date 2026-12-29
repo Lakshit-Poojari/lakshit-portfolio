@@ -6,7 +6,7 @@ import TextLink from "@/components/ui/TextLink";
 
 export default function Home() {
   return (
-    <main>
+    <main id="main-content">
       <Section aria-labelledby="preview-heading" className="bg-surface">
         <SectionHeading
           id="preview-heading"
