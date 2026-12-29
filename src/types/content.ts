@@ -11,7 +11,7 @@ export type Profile = {
   readonly philosophy: string;
   readonly currentFocus: {
     readonly primary: string;
-    readonly technologies: readonly string[];
+    readonly technologies: readonly TechnologyId[];
     readonly exploring: readonly string[];
   };
 };
@@ -54,7 +54,11 @@ export type Exploration = {
 export type YearMonth = `${number}-${number}`;
 export type IsoDate = `${number}-${number}-${number}`;
 
-export type EmploymentType = "full-time" | "part-time" | "internship" | "contract";
+export type EmploymentType =
+  | "full-time"
+  | "part-time"
+  | "internship"
+  | "contract";
 export type WorkArrangement = "on-site" | "hybrid" | "remote";
 
 export type Experience = {
@@ -109,4 +113,3 @@ export type Project = {
   readonly published: boolean;
   readonly featured: boolean;
 };
-
