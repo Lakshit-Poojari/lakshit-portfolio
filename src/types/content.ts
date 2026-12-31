@@ -18,6 +18,7 @@ export type Profile = {
     readonly title: string;
     readonly body: string;
   };
+  readonly beyondWork: string;
 };
 
 export type SocialPlatform = "github" | "linkedin" | "email";

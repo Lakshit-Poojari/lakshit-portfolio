@@ -20,4 +20,6 @@ export const profile: Profile = {
     technologies: ["nextjs", "react", "nodejs"],
     exploring: ["Data Structures and Algorithms", "System Design"],
   },
+    beyondWork:
+    "Outside assigned tasks, I like thinking about products and business ideas: what problem they solve and who they're for. I also learn independently, following whatever I'm curious about.",
 };
