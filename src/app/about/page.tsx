@@ -9,6 +9,7 @@ import CertificationsSection from "@/features/about/CertificationsSection";
 import MindsetGrid from "@/features/about/MindsetGrid";
 import CurrentFocus from "@/features/about/CurrentFocus";
 import PhilosophyStatement from "@/components/shared/PhilosophyStatement";
+import ContactCTA from "@/components/shared/ContactCTA";
 
 export const metadata: Metadata = {
   title: `About | ${profile.name}`,
@@ -27,6 +28,7 @@ export default function AboutPage() {
       <MindsetGrid />
       <CurrentFocus />
       <PhilosophyStatement />
+      <ContactCTA title={profile.about.ctaHeading} />
     </main>
   );
 }

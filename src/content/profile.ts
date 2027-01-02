@@ -20,11 +20,12 @@ export const profile: Profile = {
     technologies: ["nextjs", "react", "nodejs"],
     exploring: ["Data Structures and Algorithms", "System Design"],
   },
- 
+
   about: {
     heading: "The curious builder behind the code.",
     introduction:
       "I'm Lakshit, a developer who enjoys understanding how things work, not just making them work.",
     philosophySupport: "Understanding is just as important as implementation.",
+    ctaHeading: "Good ideas start with a conversation.",
   },
 };

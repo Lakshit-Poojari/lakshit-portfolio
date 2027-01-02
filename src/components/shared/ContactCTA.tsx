@@ -2,7 +2,13 @@ import Section from "@/components/layout/Section";
 import { ButtonLink } from "@/components/ui/Button";
 import { socialLinks } from "@/content/social-links";
 
-export default function ContactCTA() {
+type ContactCTAProps = {
+  title?: string;
+};
+
+export default function ContactCTA({
+  title = "Let's build something meaningful.",
+}: ContactCTAProps) {
   const email = socialLinks.find((link) => link.id === "email");
 
   return (
@@ -14,7 +20,7 @@ export default function ContactCTA() {
         id="contact-cta-heading"
         className="max-w-3xl text-section font-semibold"
       >
-        Let&apos;s build something meaningful.
+                {title}
       </h2>
       <div className="mt-8 flex flex-wrap gap-4">
         <ButtonLink href="/contact" variant="inverted">

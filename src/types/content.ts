@@ -18,11 +18,12 @@ export type Profile = {
     readonly title: string;
     readonly body: string;
   };
-  
+
   readonly about: {
     readonly heading: string;
     readonly introduction: string;
     readonly philosophySupport: string;
+    readonly ctaHeading: string;
   };
 };
 
