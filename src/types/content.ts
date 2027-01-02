@@ -18,10 +18,11 @@ export type Profile = {
     readonly title: string;
     readonly body: string;
   };
-  readonly beyondWork: string;
+  
   readonly about: {
     readonly heading: string;
     readonly introduction: string;
+    readonly philosophySupport: string;
   };
 };
 
@@ -121,4 +122,10 @@ export type Project = {
   };
   readonly published: boolean;
   readonly featured: boolean;
+};
+
+export type MindsetPrinciple = {
+  readonly id: string;
+  readonly title: string;
+  readonly description?: string;
 };

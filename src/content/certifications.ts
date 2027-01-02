@@ -3,7 +3,7 @@ import { Certification } from "@/types/content";
 export const certifications: readonly Certification[] = [
   {
     id: "webtech-python-full-stack",
-    name: "Python Full-Stack Developer",
+    name: "Full-Stack Developer",
     issuer: "Webtech Computer Education",
     issuedOn: "2025-10-18",
   },

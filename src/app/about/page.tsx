@@ -4,6 +4,11 @@ import AboutHero from "@/features/about/AboutHero";
 import PersonalIntroduction from "@/features/about/PersonalIntroduction";
 import JourneyTimeline from "@/features/about/JourneyTimeline";
 import ExperienceSection from "@/features/about/ExperienceSection";
+import EducationSection from "@/features/about/EducationSection";
+import CertificationsSection from "@/features/about/CertificationsSection";
+import MindsetGrid from "@/features/about/MindsetGrid";
+import CurrentFocus from "@/features/about/CurrentFocus";
+import PhilosophyStatement from "@/components/shared/PhilosophyStatement";
 
 export const metadata: Metadata = {
   title: `About | ${profile.name}`,
@@ -17,6 +22,11 @@ export default function AboutPage() {
       <PersonalIntroduction />
       <JourneyTimeline />
       <ExperienceSection />
+      <EducationSection />
+      <CertificationsSection />
+      <MindsetGrid />
+      <CurrentFocus />
+      <PhilosophyStatement />
     </main>
   );
 }
