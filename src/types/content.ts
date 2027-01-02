@@ -6,6 +6,7 @@ export type Profile = {
   readonly identity: string;
   readonly role: string;
   readonly location: string;
+  readonly beyondWork: string;
   readonly heroHeading: string;
   readonly introduction: string;
   readonly philosophy: string;

@@ -1,7 +1,7 @@
 import Section from "@/components/layout/Section";
 import SectionHeading from "@/components/shared/SectionHeading";
 import { getFeaturedProjects } from "@/content/projects";
-import ProjectCard from "@/content/projects/ProjectCard";
+import ProjectCard from "../projects/ProjectCard";
 
 export default function SelectedWork() {
   const projects = getFeaturedProjects();

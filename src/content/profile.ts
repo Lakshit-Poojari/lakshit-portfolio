@@ -15,6 +15,8 @@ export const profile: Profile = {
     body: "Making something work is only part of the job for me. I want to understand why it works, how its pieces connect, and what could be better. So I start with the problem, think about the whole system, and keep improving what I build.",
   },
   philosophy: "Think deeply. Build thoughtfully. Keep exploring.",
+  beyondWork:
+    "Outside assigned tasks, I learn independently, following whatever I'm curious about.",
   currentFocus: {
     primary: "Full Stack Development",
     technologies: ["nextjs", "react", "nodejs"],
