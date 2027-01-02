@@ -19,6 +19,10 @@ export type Profile = {
     readonly body: string;
   };
   readonly beyondWork: string;
+  readonly about: {
+    readonly heading: string;
+    readonly introduction: string;
+  };
 };
 
 export type SocialPlatform = "github" | "linkedin" | "email";
