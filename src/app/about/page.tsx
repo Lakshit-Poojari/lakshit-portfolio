@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { profile } from "@/content/profile";
 import AboutHero from "@/features/about/AboutHero";
 import PersonalIntroduction from "@/features/about/PersonalIntroduction";
+import JourneyTimeline from "@/features/about/JourneyTimeline";
+import ExperienceSection from "@/features/about/ExperienceSection";
 
 export const metadata: Metadata = {
   title: `About | ${profile.name}`,
@@ -13,6 +15,8 @@ export default function AboutPage() {
     <main id="main-content">
       <AboutHero />
       <PersonalIntroduction />
+      <JourneyTimeline />
+      <ExperienceSection />
     </main>
   );
 }
